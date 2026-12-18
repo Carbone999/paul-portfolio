@@ -78,7 +78,6 @@
     text-transform:uppercase;
     margin-bottom:64px;
   }
-  .eyebrow .tc{ color:var(--accent); font-weight:600; }
   #travaux .eyebrow{ margin-top:33px; }
   #methode .eyebrow{ margin-top:53px; }
   .eyebrow .rule{ width:28px; height:1px; background:var(--border-strong); flex:none; }
@@ -235,32 +234,9 @@
     justify-content:center;
     gap:14px;
     flex-wrap:wrap;
-    margin-bottom:44px;
-  }
-  .session{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:10px;
-    font-family:var(--font-mono);
-    font-size:13px;
-    color:var(--text-muted);
-    letter-spacing:0.06em;
-  }
-  .session .dot{
-    width:7px; height:7px; border-radius:50%;
-    background:var(--accent);
-    box-shadow:var(--glow);
-    animation:pulse 1.6s ease-in-out infinite;
-  }
-  .session .tc{ color:var(--text); font-variant-numeric:tabular-nums; }
-  @keyframes pulse{
-    0%,100%{ opacity:1; }
-    50%{ opacity:0.35; }
   }
   @media (prefers-reduced-motion: reduce){
     html{ scroll-behavior:auto; }
-    .session .dot{ animation:none; }
     .btn{ transition:none; }
   }
 
@@ -612,14 +588,13 @@
 <main id="top">
 
   <header class="hero wrap">
-    <div class="eyebrow"><span class="rule"></span><span class="tc" id="tcHero">00:00</span><span data-i18n="hero.eyebrow"> · UGC · PUBLICITÉ · FORMAT 9:16</span></div>
+    <div class="eyebrow"><span class="rule"></span><span data-i18n="hero.eyebrow">UGC · PUBLICITÉ · FORMAT 9:16</span></div>
     <h1 data-i18n-html="hero.h1">DU RUSH AU<br><span class="hl">SCROLL-STOPPER.</span><br>EN 24 HEURES.</h1>
     <p data-i18n-html="hero.sub">Monteur vidéo freelance pour agences et marques. Contenu UGC et publicité à la performance, pensé et monté 100&nbsp;% vertical.</p>
     <div class="hero-actions">
       <a href="https://calendly.com/studiovertikal/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="cta.book">Réserver un appel</a>
       <a href="#travaux" class="btn btn-ghost" data-i18n="cta.seework">Voir les travaux</a>
     </div>
-    <div class="session"><span class="dot"></span><span class="tc" id="liveTc">00:00:00:00</span><span data-i18n="hero.session"> SESSION EN COURS</span></div>
   </header>
 
   <div class="trust" id="clients">
@@ -653,7 +628,7 @@
   </div>
 
   <section id="travaux" class="wrap">
-    <div class="eyebrow"><span class="rule"></span><span class="tc">01:12</span><span data-i18n="work.eyebrow"> · SÉLECTION</span></div>
+    <div class="eyebrow"><span class="rule"></span><span data-i18n="work.eyebrow">SÉLECTION</span></div>
     <div class="section-head">
       <h2 data-i18n="work.h2">Travaux récents</h2>
       <p data-i18n="work.sub">Hooks A/B testés, déclinaisons multi-formats, livraison rapide via Frame.io.</p>
@@ -704,7 +679,7 @@
 
   <section id="methode" class="wrap">
     <div class="process-head">
-      <div class="eyebrow"><span class="rule"></span><span class="tc">03:40</span><span data-i18n="process.eyebrow"> · COMMENT ÇA SE PASSE</span></div>
+      <div class="eyebrow"><span class="rule"></span><span data-i18n="process.eyebrow">COMMENT ÇA SE PASSE</span></div>
       <div class="row">
         <h2 data-i18n-html="process.h2">Carré, rapide,<br>vertical.</h2>
         <p data-i18n="process.sub">Pas de blabla. Un process taillé pour le volume publicitaire et l'itération rapide.</p>
@@ -730,7 +705,7 @@
   </section>
 
   <section id="booking" class="wrap booking">
-    <div class="eyebrow"><span class="rule"></span><span class="tc">04:55</span><span data-i18n="booking.eyebrow"> · ON EN PARLE ?</span></div>
+    <div class="eyebrow"><span class="rule"></span><span data-i18n="booking.eyebrow">ON EN PARLE ?</span></div>
     <h2 data-i18n="booking.h2">Réserve un créneau</h2>
     <p data-i18n="booking.sub">Un appel de 30 min pour cadrer ton besoin, ton volume et tes deadlines.</p>
     <a href="https://calendly.com/studiovertikal/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="calendlyLink" data-i18n="cta.book">Réserver un appel</a>
@@ -767,15 +742,14 @@
         "nav.process": "Méthode",
         "cta.book": "Réserver un appel",
         "cta.seework": "Voir les travaux",
-        "hero.eyebrow": " · UGC · PUBLICITÉ · FORMAT 9:16",
+        "hero.eyebrow": "UGC · PUBLICITÉ · FORMAT 9:16",
         "hero.h1": "DU RUSH AU<br><span class=\"hl\">SCROLL-STOPPER.</span><br>EN 24 HEURES.",
         "hero.sub": "Monteur vidéo freelance pour agences et marques. Contenu UGC et publicité à la performance, pensé et monté 100&nbsp;% vertical.",
-        "hero.session": " SESSION EN COURS",
         "trust.label": "Ils m'ont fait confiance",
-        "work.eyebrow": " · SÉLECTION",
+        "work.eyebrow": "SÉLECTION",
         "work.h2": "Travaux récents",
         "work.sub": "Hooks A/B testés, déclinaisons multi-formats, livraison rapide via Frame.io.",
-        "process.eyebrow": " · COMMENT ÇA SE PASSE",
+        "process.eyebrow": "COMMENT ÇA SE PASSE",
         "process.h2": "Carré, rapide,<br>vertical.",
         "process.sub": "Pas de blabla. Un process taillé pour le volume publicitaire et l'itération rapide.",
         "step1.num": "01 / V1",
@@ -787,7 +761,7 @@
         "step3.num": "03 / FORMAT",
         "step3.h3": "Vertical natif",
         "step3.p": "Montage pensé 9:16 dès le départ, déclinaisons 4:5 et 1:1 sur demande. Sous-titres et sound design inclus.",
-        "booking.eyebrow": " · ON EN PARLE ?",
+        "booking.eyebrow": "ON EN PARLE ?",
         "booking.h2": "Réserve un créneau",
         "booking.sub": "Un appel de 30 min pour cadrer ton besoin, ton volume et tes deadlines.",
         "footer.line": "PAUL — MONTEUR VIDÉO · UGC &amp; ADS · FORMAT 9:16",
@@ -807,15 +781,14 @@
         "nav.process": "Process",
         "cta.book": "Book a call",
         "cta.seework": "See the work",
-        "hero.eyebrow": " · UGC · ADS · 9:16 FORMAT",
+        "hero.eyebrow": "UGC · ADS · 9:16 FORMAT",
         "hero.h1": "FROM RUSHES TO<br><span class=\"hl\">SCROLL-STOPPER.</span><br>IN 24 HOURS.",
         "hero.sub": "Freelance video editor for agencies and brands. UGC and performance ads, built and cut 100% vertical.",
-        "hero.session": " SESSION ACTIVE",
         "trust.label": "Trusted by",
-        "work.eyebrow": " · SELECTED WORK",
+        "work.eyebrow": "SELECTED WORK",
         "work.h2": "Recent work",
         "work.sub": "A/B tested hooks, multi-format versions, fast delivery via Frame.io.",
-        "process.eyebrow": " · HOW IT WORKS",
+        "process.eyebrow": "HOW IT WORKS",
         "process.h2": "Tight, fast,<br>vertical.",
         "process.sub": "No fluff. A process built for ad volume and fast iteration.",
         "step1.num": "01 / V1",
@@ -827,7 +800,7 @@
         "step3.num": "03 / FORMAT",
         "step3.h3": "Vertical-native",
         "step3.p": "Cut for 9:16 from the start, 4:5 and 1:1 versions on request. Subtitles and sound design included.",
-        "booking.eyebrow": " · LET'S TALK",
+        "booking.eyebrow": "LET'S TALK",
         "booking.h2": "Book a slot",
         "booking.sub": "A 30-minute call to scope your needs, your volume and your deadlines.",
         "footer.line": "PAUL — VIDEO EDITOR · UGC &amp; ADS · 9:16",
@@ -847,15 +820,14 @@
         "nav.process": "Proces",
         "cta.book": "Umów rozmowę",
         "cta.seework": "Zobacz realizacje",
-        "hero.eyebrow": " · UGC · REKLAMY · FORMAT 9:16",
+        "hero.eyebrow": "UGC · REKLAMY · FORMAT 9:16",
         "hero.h1": "OD MATERIAŁU DO<br><span class=\"hl\">SCROLL-STOPPERA.</span><br>W 24 GODZINY.",
         "hero.sub": "Montażysta wideo freelance dla agencji i marek. UGC i reklamy performance — myślane i montowane w 100% w pionie.",
-        "hero.session": " SESJA AKTYWNA",
         "trust.label": "Zaufali mi",
-        "work.eyebrow": " · WYBRANE REALIZACJE",
+        "work.eyebrow": "WYBRANE REALIZACJE",
         "work.h2": "Ostatnie realizacje",
         "work.sub": "Hooki testowane A/B, wersje pod różne formaty, szybka dostawa przez Frame.io.",
-        "process.eyebrow": " · JAK TO DZIAŁA",
+        "process.eyebrow": "JAK TO DZIAŁA",
         "process.h2": "Konkretnie, szybko,<br>w pionie.",
         "process.sub": "Bez gadania. Proces skrojony pod duże wolumeny reklam i szybkie iteracje.",
         "step1.num": "01 / V1",
@@ -867,7 +839,7 @@
         "step3.num": "03 / FORMAT",
         "step3.h3": "Natywny pion",
         "step3.p": "Montaż pod 9:16 od początku, wersje 4:5 i 1:1 na życzenie. Napisy i sound design w cenie.",
-        "booking.eyebrow": " · POGADAJMY?",
+        "booking.eyebrow": "POGADAJMY?",
         "booking.h2": "Zarezerwuj termin",
         "booking.sub": "30-minutowa rozmowa, żeby ustalić zakres, wolumen i deadline'y.",
         "footer.line": "PAUL — MONTAŻYSTA WIDEO · UGC &amp; ADS · FORMAT 9:16",
@@ -1016,7 +988,6 @@
 
   (function(){
     var fill = document.getElementById('scrubFill');
-    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var scrubTicking = false;
     function updateScrub(){
       var h = document.documentElement;
@@ -1033,28 +1004,6 @@
     }
     document.addEventListener('scroll', onScroll, { passive:true });
     updateScrub();
-
-    // Live timecode at 24 fps, driven by the display refresh so every frame
-    // (00 → 23) is shown in turn and seconds roll over exactly on time.
-    var FPS = 24;
-    var start = performance.now();
-    var liveTc = document.getElementById('liveTc');
-    var lastFrame = -1;
-    function pad(n, len){ return String(n).padStart(len || 2, '0'); }
-    function tick(now){
-      var totalFrames = Math.floor((now - start) * FPS / 1000);
-      if(totalFrames !== lastFrame){
-        lastFrame = totalFrames;
-        var totalSec = Math.floor(totalFrames / FPS);
-        var h = Math.floor(totalSec / 3600);
-        var m = Math.floor((totalSec % 3600) / 60);
-        var s = totalSec % 60;
-        var f = totalFrames % FPS;
-        liveTc.textContent = pad(h) + ':' + pad(m) + ':' + pad(s) + ':' + pad(f);
-      }
-      if(!reduced){ requestAnimationFrame(tick); }
-    }
-    tick(start);
   })();
 
   (function(){
