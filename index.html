@@ -26,9 +26,7 @@
     --radius:16px;
     --shadow:0 8px 24px -6px var(--accent-glow);
     --glow:0 0 10px var(--accent-glow);
-    --font-display:'Anton', 'Arial Narrow', sans-serif;
-    --font-body:'Manrope', -apple-system, 'Segoe UI', sans-serif;
-    --font-mono:'JetBrains Mono', 'SF Mono', Consolas, monospace;
+    --font:'Archivo', 'Helvetica Neue', Arial, sans-serif;
   }
 
   *{ box-sizing:border-box; }
@@ -38,7 +36,7 @@
   body{
     background:var(--bg);
     color:var(--text);
-    font-family:var(--font-body);
+    font-family:var(--font);
     margin:0;
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
@@ -57,9 +55,11 @@
   }
 
   h1,h2,h3{
-    font-family:var(--font-display);
+    font-family:var(--font);
+    font-weight:800;
+    font-stretch:62%;
     text-transform:uppercase;
-    letter-spacing:0.025em;
+    letter-spacing:0.01em;
     text-wrap:balance;
     margin:0;
     line-height:1.05;
@@ -71,7 +71,7 @@
     flex-wrap:wrap;
     row-gap:6px;
     gap:10px;
-    font-family:var(--font-mono);
+    font-family:var(--font);
     font-size:13px;
     letter-spacing:0.14em;
     color:var(--text-muted);
@@ -120,7 +120,9 @@
     display:flex;
     align-items:center;
     gap:10px;
-    font-family:var(--font-display);
+    font-family:var(--font);
+    font-weight:800;
+    font-stretch:62%;
     font-size:19px;
     letter-spacing:0.03em;
   }
@@ -131,7 +133,8 @@
     flex:none;
   }
   .brand small{
-    font-family:var(--font-mono);
+    font-family:var(--font);
+    font-stretch:100%;
     font-size:12px;
     letter-spacing:0.08em;
     color:var(--text-muted);
@@ -163,7 +166,7 @@
     flex:none;
   }
   .lang-btn{
-    font-family:var(--font-mono);
+    font-family:var(--font);
     font-size:11.5px;
     font-weight:500;
     letter-spacing:0.08em;
@@ -184,7 +187,7 @@
     display:inline-flex;
     align-items:center;
     gap:8px;
-    font-family:var(--font-body);
+    font-family:var(--font);
     font-weight:700;
     font-size:14.5px;
     text-decoration:none;
@@ -218,7 +221,7 @@
   .hero .eyebrow{ justify-content:center; }
   .hero h1{
     font-size:clamp(40px, 6.6vw, 84px);
-    max-width:15ch;
+    max-width:24ch;
     margin:0 auto;
   }
   .hero h1 .hl{ color:var(--accent); }
@@ -248,7 +251,7 @@
   }
   .trust-label{
     text-align:center;
-    font-family:var(--font-mono);
+    font-family:var(--font);
     font-size:12.5px;
     letter-spacing:0.18em;
     color:var(--text-faint);
@@ -376,7 +379,7 @@
     gap:40px;
     flex-wrap:wrap;
   }
-  .process-head .row h2{ font-size:clamp(42px, 5.7vw, 68px); }
+  .process-head .row h2{ font-size:clamp(38px, 5.7vw, 68px); }
   .process-head p{
     font-size:16.5px;
     line-height:1.6;
@@ -398,14 +401,15 @@
   }
   .process-cell:last-child{ border-right:none; }
   .process-num{
-    font-family:var(--font-mono);
+    font-family:var(--font);
     font-size:13px;
     color:var(--accent);
     letter-spacing:0.08em;
     margin-bottom:18px;
   }
   .process-cell h3{
-    font-family:var(--font-body);
+    font-family:var(--font);
+    font-stretch:100%;
     font-size:19px;
     font-weight:700;
     text-transform:none;
@@ -433,7 +437,7 @@
   .booking h2{
     font-size:clamp(34px, 5.4vw, 60px);
     line-height:1.25;
-    max-width:16ch;
+    max-width:24ch;
     margin:0 auto;
   }
   .booking p{
@@ -471,7 +475,7 @@
   }
   .legal-head h2{
     margin:0;
-    font-family:var(--font-display); font-weight:400;
+    font-family:var(--font); font-weight:800;
     font-size:26px; line-height:1.1; letter-spacing:0.01em;
     text-transform:uppercase;
   }
@@ -484,7 +488,7 @@
   .legal-body{ padding:8px 28px 28px; }
   .legal-body h3{
     margin:26px 0 10px;
-    font-family:var(--font-mono); font-size:12px; font-weight:600;
+    font-family:var(--font); font-size:12px; font-weight:600; font-stretch:100%;
     letter-spacing:0.14em; text-transform:uppercase; color:var(--accent);
   }
   .legal-body p{ margin:0 0 12px; font-size:14.5px; line-height:1.65; color:var(--text-muted); }
@@ -492,7 +496,7 @@
   .legal-body a{ color:var(--text); }
   .legal-body small{
     display:block; margin-top:22px;
-    font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.04em; color:var(--text-faint);
+    font-family:var(--font); font-size:11.5px; letter-spacing:0.04em; color:var(--text-faint);
   }
   @media (max-width:480px){
     .legal-head{ padding:18px 20px; }
@@ -510,7 +514,7 @@
     align-items:center;
     flex-wrap:wrap;
     gap:16px;
-    font-family:var(--font-mono);
+    font-family:var(--font);
     font-size:12.5px;
     color:var(--text-faint);
     letter-spacing:0.04em;
