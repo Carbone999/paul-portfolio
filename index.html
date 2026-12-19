@@ -20,12 +20,9 @@
     --accent:#ff5a3b;
     --accent-2:#ff836c;
     --accent-dim:rgba(255,90,59,0.14);
-    --accent-glow:rgba(255,90,59,0.35);
-    /* One radius for every rectangular block, one shadow, one glow.
+    /* One radius for every rectangular block. No shadow, glow or gradient.
        Pills (999px) and circles (50%) are shapes, not radius choices. */
     --radius:16px;
-    --shadow:0 8px 24px -6px var(--accent-glow);
-    --glow:0 0 10px var(--accent-glow);
     --font:'Helvetica Neue', 'Archivo', Arial, sans-serif;
   }
 
@@ -94,8 +91,7 @@
     transform:scaleX(0);
     transform-origin:left center;
     will-change:transform;
-    background:linear-gradient(90deg, var(--accent), var(--accent-2));
-    box-shadow:var(--glow);
+    background:var(--accent);
   }
 
   /* ---------- nav ---------- */
@@ -126,7 +122,6 @@
   .brand-dot{
     width:8px; height:8px; border-radius:50%;
     background:var(--accent);
-    box-shadow:var(--glow);
     flex:none;
   }
   .brand small{
@@ -192,15 +187,14 @@
     white-space:nowrap;
     cursor:pointer;
     border:1px solid transparent;
-    transition:transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    transition:background 0.15s ease, border-color 0.15s ease;
   }
   .btn:focus-visible{ outline:2px solid var(--accent-2); outline-offset:3px; }
   .btn-primary, .nav-links a.btn-primary{
-    background:linear-gradient(180deg, var(--accent-2), var(--accent));
+    background:var(--accent);
     color:#1a0906;
-    box-shadow:var(--shadow);
   }
-  .btn-primary:hover{ transform:translateY(-1px); }
+  .btn-primary:hover, .nav-links a.btn-primary:hover{ background:var(--accent-2); color:#1a0906; }
   .btn-ghost{
     background:transparent;
     color:var(--text);
@@ -288,10 +282,7 @@
     aspect-ratio:9/16;
     border-radius:var(--radius);
     border:1px solid var(--border);
-    background:
-      radial-gradient(circle at 50% 20%, rgba(255,106,72,0.12), transparent 55%),
-      repeating-linear-gradient(0deg, rgba(244,241,234,0.025) 0px, rgba(244,241,234,0.025) 1px, transparent 1px, transparent 26px),
-      linear-gradient(180deg, var(--bg-raised-2), var(--bg-raised));
+    background:var(--bg-raised);
     overflow:hidden;
     display:flex;
     flex-direction:column;
