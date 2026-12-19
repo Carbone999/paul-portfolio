@@ -12,7 +12,7 @@ Site vitrine (UGC, publicité, format vertical 9:16).
 |---|---|
 | `index.html` | Tout le site : textes, styles, scripts, logos clients (images intégrées en base64), sélecteur de langue FR / EN / PL |
 | `carousel.css` | Bandeau défilant des logos clients. **Ne pas modifier** sans demande explicite de Paul. |
-| `fonts/` | Police Archivo (variable : largeur 62–125 %, graisse 400–900) hébergée sur le site (latin + caractères polonais), déclarée dans `fonts/fonts.css`. Aucun appel à Google Fonts : l'adresse IP des visiteurs n'est pas transmise à Google. Licence libre SIL OFL. |
+| `fonts/` | Le site s'affiche en Helvetica Neue (Mac, iPhone) ; ailleurs, police Archivo (variable : largeur 62–125 %, graisse 400–900) hébergée sur le site (latin + caractères polonais), déclarée dans `fonts/fonts.css`. Aucun appel à Google Fonts : l'adresse IP des visiteurs n'est pas transmise à Google. Licence libre SIL OFL. |
 | `_headers` | Règles de cache Netlify (la page n'est jamais gardée en cache) |
 | `.gitignore` | Fichiers exclus de Git (`.netlify`, `.env`) |
 

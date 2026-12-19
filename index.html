@@ -26,7 +26,7 @@
     --radius:16px;
     --shadow:0 8px 24px -6px var(--accent-glow);
     --glow:0 0 10px var(--accent-glow);
-    --font:'Archivo', 'Helvetica Neue', Arial, sans-serif;
+    --font:'Helvetica Neue', 'Archivo', Arial, sans-serif;
   }
 
   *{ box-sizing:border-box; }
@@ -56,10 +56,9 @@
 
   h1,h2,h3{
     font-family:var(--font);
-    font-weight:800;
-    font-stretch:62%;
+    font-weight:700;
     text-transform:uppercase;
-    letter-spacing:0.01em;
+    letter-spacing:-0.02em;
     text-wrap:balance;
     margin:0;
     line-height:1.05;
@@ -80,7 +79,6 @@
   }
   #travaux .eyebrow{ margin-top:33px; }
   #methode .eyebrow{ margin-top:53px; }
-  .eyebrow .rule{ width:28px; height:1px; background:var(--border-strong); flex:none; }
 
   /* ---------- scroll timeline ---------- */
   .scrub{
@@ -121,8 +119,7 @@
     align-items:center;
     gap:10px;
     font-family:var(--font);
-    font-weight:800;
-    font-stretch:62%;
+    font-weight:700;
     font-size:19px;
     letter-spacing:0.03em;
   }
@@ -134,7 +131,6 @@
   }
   .brand small{
     font-family:var(--font);
-    font-stretch:100%;
     font-size:12px;
     letter-spacing:0.08em;
     color:var(--text-muted);
@@ -144,7 +140,7 @@
   .nav-links{
     display:flex;
     align-items:center;
-    gap:36px;
+    gap:clamp(22px, 2.8vw, 36px);
   }
   .nav-links a{
     text-decoration:none;
@@ -220,7 +216,8 @@
   }
   .hero .eyebrow{ justify-content:center; }
   .hero h1{
-    font-size:clamp(40px, 6.6vw, 84px);
+    text-transform:none;
+    font-size:clamp(38px, 7.2vw, 91px);
     max-width:24ch;
     margin:0 auto;
   }
@@ -271,7 +268,7 @@
     margin-bottom:64px;
     flex-wrap:wrap;
   }
-  .section-head h2{ font-size:clamp(32px, 4.4vw, 52px); }
+  .section-head h2{ font-size:clamp(28px, 4vw, 48px); }
   .section-head p{
     font-size:16.5px;
     line-height:1.6;
@@ -379,7 +376,7 @@
     gap:40px;
     flex-wrap:wrap;
   }
-  .process-head .row h2{ font-size:clamp(38px, 5.7vw, 68px); }
+  .process-head .row h2{ font-size:clamp(27px, 5vw, 60px); }
   .process-head p{
     font-size:16.5px;
     line-height:1.6;
@@ -409,7 +406,6 @@
   }
   .process-cell h3{
     font-family:var(--font);
-    font-stretch:100%;
     font-size:19px;
     font-weight:700;
     text-transform:none;
@@ -435,7 +431,7 @@
   }
   .booking .eyebrow{ justify-content:center; }
   .booking h2{
-    font-size:clamp(34px, 5.4vw, 60px);
+    font-size:clamp(26px, 4.8vw, 54px);
     line-height:1.25;
     max-width:24ch;
     margin:0 auto;
@@ -475,20 +471,20 @@
   }
   .legal-head h2{
     margin:0;
-    font-family:var(--font); font-weight:800;
+    font-family:var(--font); font-weight:700;
     font-size:26px; line-height:1.1; letter-spacing:0.01em;
     text-transform:uppercase;
   }
   .legal-close{
     flex:none; width:36px; height:36px; border-radius:50%;
     border:1px solid var(--border-strong); background:none;
-    color:var(--text); font-size:20px; line-height:1; cursor:pointer;
+    color:var(--text); font-family:var(--font); font-size:20px; line-height:1; cursor:pointer;
   }
   .legal-close:hover{ border-color:var(--text-muted); }
   .legal-body{ padding:8px 28px 28px; }
   .legal-body h3{
     margin:26px 0 10px;
-    font-family:var(--font); font-size:12px; font-weight:600; font-stretch:100%;
+    font-family:var(--font); font-size:12px; font-weight:600;
     letter-spacing:0.14em; text-transform:uppercase; color:var(--accent);
   }
   .legal-body p{ margin:0 0 12px; font-size:14.5px; line-height:1.65; color:var(--text-muted); }
@@ -592,8 +588,8 @@
 <main id="top">
 
   <header class="hero wrap">
-    <div class="eyebrow"><span class="rule"></span><span data-i18n="hero.eyebrow">UGC · PUBLICITÉ · FORMAT 9:16</span></div>
-    <h1 data-i18n-html="hero.h1">DU RUSH AU<br><span class="hl">SCROLL-STOPPER.</span><br>EN 24 HEURES.</h1>
+    <div class="eyebrow"><span data-i18n="hero.eyebrow">UGC · PUBLICITÉ · FORMAT 9:16</span></div>
+    <h1 data-i18n-html="hero.h1">Du rush au<br><span class="hl">scroll-stopper.</span><br>En 24 heures.</h1>
     <p data-i18n-html="hero.sub">Monteur vidéo freelance pour agences et marques. Contenu UGC et publicité à la performance, pensé et monté 100&nbsp;% vertical.</p>
     <div class="hero-actions">
       <a href="https://calendly.com/studiovertikal/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="cta.book">Réserver un appel</a>
@@ -632,7 +628,7 @@
   </div>
 
   <section id="travaux" class="wrap">
-    <div class="eyebrow"><span class="rule"></span><span data-i18n="work.eyebrow">SÉLECTION</span></div>
+    <div class="eyebrow"><span data-i18n="work.eyebrow">SÉLECTION</span></div>
     <div class="section-head">
       <h2 data-i18n="work.h2">Travaux récents</h2>
       <p data-i18n="work.sub">Hooks A/B testés, déclinaisons multi-formats, livraison rapide via Frame.io.</p>
@@ -683,7 +679,7 @@
 
   <section id="methode" class="wrap">
     <div class="process-head">
-      <div class="eyebrow"><span class="rule"></span><span data-i18n="process.eyebrow">COMMENT ÇA SE PASSE</span></div>
+      <div class="eyebrow"><span data-i18n="process.eyebrow">COMMENT ÇA SE PASSE</span></div>
       <div class="row">
         <h2 data-i18n-html="process.h2">Carré, rapide,<br>vertical.</h2>
         <p data-i18n="process.sub">Pas de blabla. Un process taillé pour le volume publicitaire et l'itération rapide.</p>
@@ -709,7 +705,7 @@
   </section>
 
   <section id="booking" class="wrap booking">
-    <div class="eyebrow"><span class="rule"></span><span data-i18n="booking.eyebrow">ON EN PARLE ?</span></div>
+    <div class="eyebrow"><span data-i18n="booking.eyebrow">ON EN PARLE ?</span></div>
     <h2 data-i18n="booking.h2">Réserve un créneau</h2>
     <p data-i18n="booking.sub">Un appel de 30 min pour cadrer ton besoin, ton volume et tes deadlines.</p>
     <a href="https://calendly.com/studiovertikal/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="calendlyLink" data-i18n="cta.book">Réserver un appel</a>
@@ -719,7 +715,7 @@
 
 <footer>
   <div class="wrap footer-inner">
-    <span data-i18n-html="footer.line">PAUL — MONTEUR VIDÉO · UGC &amp; ADS · FORMAT 9:16</span>
+    <span data-i18n-html="footer.line">PAUL · MONTEUR VIDÉO · UGC &amp; ADS · FORMAT 9:16</span>
     <button type="button" class="legal-open" data-i18n="footer.legal">Mentions légales</button>
     <a href="#top" data-i18n="footer.top">↑ Retour en haut</a>
   </div>
@@ -747,7 +743,7 @@
         "cta.book": "Réserver un appel",
         "cta.seework": "Voir les travaux",
         "hero.eyebrow": "UGC · PUBLICITÉ · FORMAT 9:16",
-        "hero.h1": "DU RUSH AU<br><span class=\"hl\">SCROLL-STOPPER.</span><br>EN 24 HEURES.",
+        "hero.h1": "Du rush au<br><span class=\"hl\">scroll-stopper.</span><br>En 24 heures.",
         "hero.sub": "Monteur vidéo freelance pour agences et marques. Contenu UGC et publicité à la performance, pensé et monté 100&nbsp;% vertical.",
         "trust.label": "Ils m'ont fait confiance",
         "work.eyebrow": "SÉLECTION",
@@ -768,12 +764,12 @@
         "booking.eyebrow": "ON EN PARLE ?",
         "booking.h2": "Réserve un créneau",
         "booking.sub": "Un appel de 30 min pour cadrer ton besoin, ton volume et tes deadlines.",
-        "footer.line": "PAUL — MONTEUR VIDÉO · UGC &amp; ADS · FORMAT 9:16",
+        "footer.line": "PAUL · MONTEUR VIDÉO · UGC &amp; ADS · FORMAT 9:16",
         "footer.top": "↑ Retour en haut",
         "footer.legal": "Mentions légales",
         "legal.title": "Mentions légales et confidentialité",
         "legal.close": "Fermer",
-        "legal.body": "<h3>Éditeur</h3><p>Paul Doignon — entreprise individuelle (jednoosobowa działalność gospodarcza) inscrite au registre CEIDG.<br>ul. Lipowa 3D, 30-702 Kraków, Pologne<br>REGON : 543774020<br>E-mail : <a href='mailto:paul.doignon@gmail.com'>paul.doignon@gmail.com</a></p><h3>Hébergement</h3><p>Site hébergé par Netlify, Inc. (San Francisco, États-Unis) — netlify.com. Vidéos diffusées par Cloudinary — cloudinary.com.</p><h3>Confidentialité</h3><p>Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience ni de publicité. Les polices sont hébergées sur le site : aucune donnée n'est transmise à Google.</p><p><strong>Langue choisie.</strong> Elle est enregistrée uniquement dans ton navigateur (stockage local « pd_lang ») et n'est jamais transmise. Tu peux l'effacer depuis les réglages de ton navigateur.</p><p><strong>Données techniques.</strong> Pour afficher le site et les vidéos, Netlify et Cloudinary reçoivent ton adresse IP et des informations techniques (navigateur, pages demandées). Elles servent uniquement au fonctionnement et à la sécurité du site (intérêt légitime, art. 6.1.f du RGPD). Ces prestataires peuvent les traiter hors de l'Union européenne, notamment aux États-Unis, avec les garanties prévues par le RGPD.</p><p><strong>Réservation.</strong> Le bouton « Réserver un appel » ouvre Calendly, qui applique sa propre politique de confidentialité. Les informations saisies lors d'une réservation me sont transmises pour organiser l'appel (art. 6.1.b du RGPD) et ne servent qu'à ce rendez-vous et à la suite de notre échange.</p><p><strong>Tes droits.</strong> Le responsable du traitement est Paul Doignon (coordonnées ci-dessus). Tu peux demander l'accès à tes données, leur rectification, leur effacement, la limitation de leur traitement ou leur portabilité, et t'opposer à leur traitement, en écrivant à paul.doignon@gmail.com. Tu peux aussi adresser une réclamation à l'autorité polonaise de protection des données : Prezes Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Varsovie — uodo.gov.pl.</p><small>Dernière mise à jour : novembre 2026</small>",
+        "legal.body": "<h3>Éditeur</h3><p>Paul Doignon, entreprise individuelle (jednoosobowa działalność gospodarcza) inscrite au registre CEIDG.<br>ul. Lipowa 3D, 30-702 Kraków, Pologne<br>REGON : 543774020<br>E-mail : <a href='mailto:paul.doignon@gmail.com'>paul.doignon@gmail.com</a></p><h3>Hébergement</h3><p>Site hébergé par Netlify, Inc. (San Francisco, États-Unis), netlify.com. Vidéos diffusées par Cloudinary, cloudinary.com.</p><h3>Confidentialité</h3><p>Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience ni de publicité. Les polices sont hébergées sur le site : aucune donnée n'est transmise à Google.</p><p><strong>Langue choisie.</strong> Elle est enregistrée uniquement dans ton navigateur (stockage local « pd_lang ») et n'est jamais transmise. Tu peux l'effacer depuis les réglages de ton navigateur.</p><p><strong>Données techniques.</strong> Pour afficher le site et les vidéos, Netlify et Cloudinary reçoivent ton adresse IP et des informations techniques (navigateur, pages demandées). Elles servent uniquement au fonctionnement et à la sécurité du site (intérêt légitime, art. 6.1.f du RGPD). Ces prestataires peuvent les traiter hors de l'Union européenne, notamment aux États-Unis, avec les garanties prévues par le RGPD.</p><p><strong>Réservation.</strong> Le bouton « Réserver un appel » ouvre Calendly, qui applique sa propre politique de confidentialité. Les informations saisies lors d'une réservation me sont transmises pour organiser l'appel (art. 6.1.b du RGPD) et ne servent qu'à ce rendez-vous et à la suite de notre échange.</p><p><strong>Tes droits.</strong> Le responsable du traitement est Paul Doignon (coordonnées ci-dessus). Tu peux demander l'accès à tes données, leur rectification, leur effacement, la limitation de leur traitement ou leur portabilité, et t'opposer à leur traitement, en écrivant à paul.doignon@gmail.com. Tu peux aussi adresser une réclamation à l'autorité polonaise de protection des données : Prezes Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Varsovie, uodo.gov.pl.</p><small>Dernière mise à jour : novembre 2026</small>",
         "a11y.play": "Lire la vidéo",
         "a11y.fullscreen": "Plein écran"
       },
@@ -786,7 +782,7 @@
         "cta.book": "Book a call",
         "cta.seework": "See the work",
         "hero.eyebrow": "UGC · ADS · 9:16 FORMAT",
-        "hero.h1": "FROM RUSHES TO<br><span class=\"hl\">SCROLL-STOPPER.</span><br>IN 24 HOURS.",
+        "hero.h1": "From rushes to<br><span class=\"hl\">scroll-stopper.</span><br>In 24 hours.",
         "hero.sub": "Freelance video editor for agencies and brands. UGC and performance ads, built and cut 100% vertical.",
         "trust.label": "Trusted by",
         "work.eyebrow": "SELECTED WORK",
@@ -807,12 +803,12 @@
         "booking.eyebrow": "LET'S TALK",
         "booking.h2": "Book a slot",
         "booking.sub": "A 30-minute call to scope your needs, your volume and your deadlines.",
-        "footer.line": "PAUL — VIDEO EDITOR · UGC &amp; ADS · 9:16",
+        "footer.line": "PAUL · VIDEO EDITOR · UGC &amp; ADS · 9:16",
         "footer.top": "↑ Back to top",
         "footer.legal": "Legal notice",
         "legal.title": "Legal notice and privacy",
         "legal.close": "Close",
-        "legal.body": "<h3>Publisher</h3><p>Paul Doignon — sole proprietorship (jednoosobowa działalność gospodarcza) registered in the Polish CEIDG business register.<br>ul. Lipowa 3D, 30-702 Kraków, Poland<br>REGON: 543774020<br>Email: <a href='mailto:paul.doignon@gmail.com'>paul.doignon@gmail.com</a></p><h3>Hosting</h3><p>Website hosted by Netlify, Inc. (San Francisco, USA) — netlify.com. Videos delivered by Cloudinary — cloudinary.com.</p><h3>Privacy</h3><p>This website sets no cookies and uses no analytics or advertising tools. Fonts are hosted on the site itself, so no data is sent to Google.</p><p><strong>Language preference.</strong> It is stored only in your browser (local storage, “pd_lang”) and is never sent anywhere. You can clear it in your browser settings.</p><p><strong>Technical data.</strong> To display the site and its videos, Netlify and Cloudinary receive your IP address and technical information (browser, pages requested). This data is used only to run and secure the site (legitimate interest, Art. 6(1)(f) GDPR). These providers may process it outside the European Union, notably in the United States, with the safeguards required by the GDPR.</p><p><strong>Booking.</strong> The “Book a call” button opens Calendly, which applies its own privacy policy. The details you enter when booking are passed to me to arrange the call (Art. 6(1)(b) GDPR) and are used only for that meeting and our follow-up.</p><p><strong>Your rights.</strong> The data controller is Paul Doignon (contact details above). You can request access to, correction, erasure or restriction of your data, its portability, or object to its processing by writing to paul.doignon@gmail.com. You can also lodge a complaint with the Polish data protection authority: Prezes Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warsaw — uodo.gov.pl.</p><small>Last updated: November 2026</small>",
+        "legal.body": "<h3>Publisher</h3><p>Paul Doignon, sole proprietorship (jednoosobowa działalność gospodarcza) registered in the Polish CEIDG business register.<br>ul. Lipowa 3D, 30-702 Kraków, Poland<br>REGON: 543774020<br>Email: <a href='mailto:paul.doignon@gmail.com'>paul.doignon@gmail.com</a></p><h3>Hosting</h3><p>Website hosted by Netlify, Inc. (San Francisco, USA), netlify.com. Videos delivered by Cloudinary, cloudinary.com.</p><h3>Privacy</h3><p>This website sets no cookies and uses no analytics or advertising tools. Fonts are hosted on the site itself, so no data is sent to Google.</p><p><strong>Language preference.</strong> It is stored only in your browser (local storage, “pd_lang”) and is never sent anywhere. You can clear it in your browser settings.</p><p><strong>Technical data.</strong> To display the site and its videos, Netlify and Cloudinary receive your IP address and technical information (browser, pages requested). This data is used only to run and secure the site (legitimate interest, Art. 6(1)(f) GDPR). These providers may process it outside the European Union, notably in the United States, with the safeguards required by the GDPR.</p><p><strong>Booking.</strong> The “Book a call” button opens Calendly, which applies its own privacy policy. The details you enter when booking are passed to me to arrange the call (Art. 6(1)(b) GDPR) and are used only for that meeting and our follow-up.</p><p><strong>Your rights.</strong> The data controller is Paul Doignon (contact details above). You can request access to, correction, erasure or restriction of your data, its portability, or object to its processing by writing to paul.doignon@gmail.com. You can also lodge a complaint with the Polish data protection authority: Prezes Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warsaw, uodo.gov.pl.</p><small>Last updated: November 2026</small>",
         "a11y.play": "Play video",
         "a11y.fullscreen": "Fullscreen"
       },
@@ -825,8 +821,8 @@
         "cta.book": "Umów rozmowę",
         "cta.seework": "Zobacz realizacje",
         "hero.eyebrow": "UGC · REKLAMY · FORMAT 9:16",
-        "hero.h1": "OD MATERIAŁU DO<br><span class=\"hl\">SCROLL-STOPPERA.</span><br>W 24 GODZINY.",
-        "hero.sub": "Montażysta wideo freelance dla agencji i marek. UGC i reklamy performance — myślane i montowane w 100% w pionie.",
+        "hero.h1": "Od materiału do<br><span class=\"hl\">scroll-stoppera.</span><br>W 24 godziny.",
+        "hero.sub": "Montażysta wideo freelance dla agencji i marek. UGC i reklamy performance, myślane i montowane w 100% w pionie.",
         "trust.label": "Zaufali mi",
         "work.eyebrow": "WYBRANE REALIZACJE",
         "work.h2": "Ostatnie realizacje",
@@ -846,12 +842,12 @@
         "booking.eyebrow": "POGADAJMY?",
         "booking.h2": "Zarezerwuj termin",
         "booking.sub": "30-minutowa rozmowa, żeby ustalić zakres, wolumen i deadline'y.",
-        "footer.line": "PAUL — MONTAŻYSTA WIDEO · UGC &amp; ADS · FORMAT 9:16",
+        "footer.line": "PAUL · MONTAŻYSTA WIDEO · UGC &amp; ADS · FORMAT 9:16",
         "footer.top": "↑ Do góry",
         "footer.legal": "Informacje prawne",
         "legal.title": "Informacje prawne i prywatność",
         "legal.close": "Zamknij",
-        "legal.body": "<h3>Usługodawca</h3><p>Paul Doignon — jednoosobowa działalność gospodarcza wpisana do CEIDG.<br>ul. Lipowa 3D, 30-702 Kraków, Polska<br>REGON: 543774020<br>E-mail: <a href='mailto:paul.doignon@gmail.com'>paul.doignon@gmail.com</a></p><h3>Hosting</h3><p>Strona jest hostowana przez Netlify, Inc. (San Francisco, USA) — netlify.com. Filmy są udostępniane przez Cloudinary — cloudinary.com.</p><h3>Prywatność</h3><p>Ta strona nie używa plików cookie ani narzędzi analitycznych czy reklamowych. Czcionki są hostowane na tej stronie, więc żadne dane nie są przekazywane do Google.</p><p><strong>Wybrany język.</strong> Jest zapisywany wyłącznie w Twojej przeglądarce (pamięć lokalna „pd_lang”) i nigdzie nie jest przesyłany. Możesz go usunąć w ustawieniach przeglądarki.</p><p><strong>Dane techniczne.</strong> Aby wyświetlić stronę i filmy, Netlify i Cloudinary otrzymują Twój adres IP oraz informacje techniczne (przeglądarka, odwiedzane podstrony). Dane te służą wyłącznie do działania i zabezpieczenia strony (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO). Dostawcy ci mogą przetwarzać je poza Unią Europejską, w szczególności w USA, z zachowaniem zabezpieczeń wymaganych przez RODO.</p><p><strong>Rezerwacja.</strong> Przycisk „Umów rozmowę” otwiera serwis Calendly, który stosuje własną politykę prywatności. Dane podane przy rezerwacji trafiają do mnie w celu zorganizowania rozmowy (art. 6 ust. 1 lit. b RODO) i służą wyłącznie do tego spotkania oraz dalszego kontaktu.</p><p><strong>Twoje prawa.</strong> Administratorem danych jest Paul Doignon (dane kontaktowe powyżej). Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia, a także prawo sprzeciwu — wystarczy napisać na adres paul.doignon@gmail.com. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warszawa — uodo.gov.pl.</p><small>Ostatnia aktualizacja: listopad 2026</small>",
+        "legal.body": "<h3>Usługodawca</h3><p>Paul Doignon, jednoosobowa działalność gospodarcza wpisana do CEIDG.<br>ul. Lipowa 3D, 30-702 Kraków, Polska<br>REGON: 543774020<br>E-mail: <a href='mailto:paul.doignon@gmail.com'>paul.doignon@gmail.com</a></p><h3>Hosting</h3><p>Strona jest hostowana przez Netlify, Inc. (San Francisco, USA), netlify.com. Filmy są udostępniane przez Cloudinary, cloudinary.com.</p><h3>Prywatność</h3><p>Ta strona nie używa plików cookie ani narzędzi analitycznych czy reklamowych. Czcionki są hostowane na tej stronie, więc żadne dane nie są przekazywane do Google.</p><p><strong>Wybrany język.</strong> Jest zapisywany wyłącznie w Twojej przeglądarce (pamięć lokalna „pd_lang”) i nigdzie nie jest przesyłany. Możesz go usunąć w ustawieniach przeglądarki.</p><p><strong>Dane techniczne.</strong> Aby wyświetlić stronę i filmy, Netlify i Cloudinary otrzymują Twój adres IP oraz informacje techniczne (przeglądarka, odwiedzane podstrony). Dane te służą wyłącznie do działania i zabezpieczenia strony (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO). Dostawcy ci mogą przetwarzać je poza Unią Europejską, w szczególności w USA, z zachowaniem zabezpieczeń wymaganych przez RODO.</p><p><strong>Rezerwacja.</strong> Przycisk „Umów rozmowę” otwiera serwis Calendly, który stosuje własną politykę prywatności. Dane podane przy rezerwacji trafiają do mnie w celu zorganizowania rozmowy (art. 6 ust. 1 lit. b RODO) i służą wyłącznie do tego spotkania oraz dalszego kontaktu.</p><p><strong>Twoje prawa.</strong> Administratorem danych jest Paul Doignon (dane kontaktowe powyżej). Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia, a także prawo sprzeciwu. Wystarczy napisać na adres paul.doignon@gmail.com. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warszawa, uodo.gov.pl.</p><small>Ostatnia aktualizacja: listopad 2026</small>",
         "a11y.play": "Odtwórz wideo",
         "a11y.fullscreen": "Pełny ekran"
       }
