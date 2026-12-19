@@ -369,16 +369,13 @@
   .process-grid{
     display:grid;
     grid-template-columns:repeat(3, 1fr);
-    border:1px solid var(--border);
-    border-radius:var(--radius);
-    overflow:hidden;
-    background:var(--bg-raised);
   }
   .process-cell{
-    padding:40px 36px;
-    border-right:1px solid var(--border);
+    padding:4px 36px;
+    border-right:1px solid var(--border-strong);
   }
-  .process-cell:last-child{ border-right:none; }
+  .process-cell:first-child{ padding-left:0; }
+  .process-cell:last-child{ border-right:none; padding-right:0; }
   .process-num{
     font-family:var(--font);
     font-size:13px;
@@ -401,8 +398,9 @@
   }
   @media (max-width:820px){
     .process-grid{ grid-template-columns:1fr; }
-    .process-cell{ border-right:none; border-bottom:1px solid var(--border); }
-    .process-cell:last-child{ border-bottom:none; }
+    .process-cell, .process-cell:first-child, .process-cell:last-child{
+      padding:28px 0; border-right:none; border-top:1px solid var(--border-strong);
+    }
   }
 
   /* ---------- booking ---------- */
@@ -510,7 +508,6 @@
     .section-head p{ max-width:none; }
     .process-head .row{ justify-content:flex-start; }
     .process-head p{ max-width:none; }
-    .process-cell{ padding:28px 22px; }
     .footer-inner{ justify-content:center; text-align:center; }
     .reel-grid{ gap:6px; margin:0 -14px; }
     .booking{ padding-bottom:120px; }
